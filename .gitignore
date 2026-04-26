@@ -1,0 +1,9 @@
+secret.toml
+.streamlit/secrets.toml
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+screenshots/
+sn-article-template 4/
+georisk-overleaf.zip
